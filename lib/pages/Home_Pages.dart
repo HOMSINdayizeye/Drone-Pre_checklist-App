@@ -1,6 +1,7 @@
 import 'package:drone_pre_checklist_app/pages/Weather_check/weather.dart';
 import 'package:flutter/material.dart';
 
+
 class HomePage extends StatefulWidget{
 
   @override
@@ -13,10 +14,12 @@ class _HomePageState extends State<HomePage>{
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
+        
+        //Bottom Navigation buttons
         bottomNavigationBar: BottomNavigationBar(items: [
           BottomNavigationBarItem(
           icon: Icon(Icons.home_filled),
-          label:'Back '
+          label:'Home '
           ),
             BottomNavigationBarItem(
           icon: Icon(Icons.view_list),
@@ -26,6 +29,7 @@ class _HomePageState extends State<HomePage>{
           icon: Icon(Icons.reset_tv),
           label: 'Reset'
           ),
+       
         ]),
         backgroundColor: Colors.blue[400],
         body: SafeArea(
@@ -40,7 +44,7 @@ class _HomePageState extends State<HomePage>{
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                       Text("hello Pilot in Comand" , style: TextStyle(
+                  Text("Hello Pilot in Comand" , style: TextStyle(
                   fontSize: 20,
                   color: Colors.white,
                   fontWeight: FontWeight.bold,
@@ -104,6 +108,7 @@ class _HomePageState extends State<HomePage>{
           height: 10,
           ),
           Row(
+          
             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             children: [
               Row(
@@ -111,6 +116,7 @@ class _HomePageState extends State<HomePage>{
               //Sunny
              Status(
               status:"☀️"
+
               ),
                //
                //Rainny
@@ -151,12 +157,17 @@ class _HomePageState extends State<HomePage>{
            SizedBox(
           height: 25,
         ),
+
+
           Expanded(
             child: 
             Container(
             color: Colors.white,
     
           ),
+          //Elevated button
+          
+        
           )
           ],
         )
@@ -165,7 +176,10 @@ class _HomePageState extends State<HomePage>{
 
         
       ),
-    ));
+      
+      
+    )
+    );
   }
 
 }

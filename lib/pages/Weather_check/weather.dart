@@ -29,6 +29,7 @@ class Status extends StatelessWidget{
         Text(
           status,
         style: TextStyle(fontSize: 20, color: Colors.yellow),
+        
         ),
     )
 
